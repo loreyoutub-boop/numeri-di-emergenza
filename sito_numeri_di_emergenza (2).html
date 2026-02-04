@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Numeri di Emergenza</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 320px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 20px;
+    }
+
+    .number {
+      margin: 15px 0;
+      padding: 15px;
+      background: #ffdddd;
+      border-radius: 12px;
+    }
+
+    .number strong {
+      display: block;
+      font-size: 22px;
+      color: #d10000;
+    }
+
+    a.call-btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #d10000;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    a.call-btn:hover {
+      background: #a00000;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>📞 Numeri di Emergenza</h1>
+
+    <div class="number">
+      <strong>112</strong>
+      Numero unico emergenze
+      <br>
+      <a class="call-btn" href="tel:112">Chiama 112</a>
+    </div>
+
+    <div class="number">
+      <strong>118</strong>
+      Emergenza sanitaria
+      <br>
+      <a class="call-btn" href="tel:118">Chiama 118</a>
+    </div>
+
+  </div>
+</body>
+</html>
